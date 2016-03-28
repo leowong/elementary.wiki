@@ -1,6 +1,6 @@
-## Source
+## Texts
 
-[[http://mrnussbaum.com/readingpassageindex/]]
+  * [[Woodpeckers]]
 
 ## Notes
 
@@ -8,6 +8,12 @@
   * [[Words]]
   * [[Grammar]]
 
-## Texts
+## Tools
 
-  * [[Woodpeckers]]
+  * [Dr.eye](http://www.dreye.com/mws/dict.php)
+  * [Learner's Dictionary](http://learnersdictionary.com/)
+  * [Merriam-Webster](http://m-w.com/)
+
+## Source
+
+  * [[http://mrnussbaum.com/readingpassageindex/]]
